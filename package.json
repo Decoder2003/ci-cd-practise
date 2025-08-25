@@ -1,0 +1,19 @@
+{
+  "name": "ci-cd-practise",
+  "version": "1.0.0",
+  "description": "This project is for education purpose only",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Decoder2003/ci-cd-practise.git"
+  },
+  "author": "Dhruv Kalra",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Decoder2003/ci-cd-practise/issues"
+  },
+  "homepage": "https://github.com/Decoder2003/ci-cd-practise#readme"
+}

@@ -1,0 +1,4 @@
+# directory to ignore
+/node_modules
+
+# files to ignore
